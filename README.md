@@ -1,5 +1,7 @@
 # Hi, I'm Kevin Huang (Kuan-Jung Huang)
 
+Personal site: [kjhuang.com](https://kjhuang.com/)
+
 
 **Software Engineer | AI & Security Enthusiast | Gamification Specialist**
 
@@ -70,6 +72,7 @@ Security:       ISO 27001, CKS, OWASP, Zero Trust Architecture
 I write about AI, security, and software engineering on my company blog:
 
 
+- [kjhuang.com/blog](https://kjhuang.com/blog)
 - [epochtechfirm.com/blog](https://epochtechfirm.com/blog/) — Topics include AI agents, LLM security, zero trust architecture, and more.
 
 
@@ -82,6 +85,8 @@ I write about AI, security, and software engineering on my company blog:
 - **Website:** [epochtechfirm.com](https://epochtechfirm.com/)
 - **Email:** mybaseball52@gmail.com
 - **Blog:** [epochtechfirm.com/blog](https://epochtechfirm.com/blog/)
+- **Personal site:** [kjhuang.com](https://kjhuang.com/)
+- **X:** [@K_J_Huang](https://x.com/K_J_Huang)
 
 
 ---
